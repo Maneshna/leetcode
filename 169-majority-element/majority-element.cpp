@@ -1,17 +1,14 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        //make a map to count the element that appears more then n/2 times
-        unordered_map<int, int> freq;
-        int n =nums.size();
+        unordered_map<int, int> mp;
+        int n = nums.size();
         for(int num: nums){
-            freq[num]++;
-            if(freq[num]>n/2){
+            mp[num]++;
+            if(mp[num]>n/2){
                 return num;
             }
-        }
-        return 0;
-        
-        
+        }  
+        return 0;      
     }
 };
