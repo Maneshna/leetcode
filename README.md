@@ -2,4 +2,4 @@
 
 ## 📊 LeetCode Progress
 
-Problems Solved: <!--COUNT_START-->266<!--COUNT_END-->
+Problems Solved: <!--COUNT_START-->267<!--COUNT_END-->
